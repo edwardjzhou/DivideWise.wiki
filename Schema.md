@@ -1,4 +1,4 @@
-#Database Schema
+# Database Schema
 
 ## users
 | Column Name   | Data Type     | Details |
@@ -40,16 +40,25 @@ index on author_id
 Column Name | Data Type | Details
 --- | --- | ---
 id | integer | not null
- | 2 | 3
+user_id | integer | not null
+group_id | integer | not null
 
 ## friendships (joins table for many users to many users)
 ref: https://www.codedodle.com/2014/12/social-network-friends-database.html
 Column Name | Data Type | Details
 --- | --- | ---
 id | integer | not null
-user_one_id |  | 
-user_two_id | |
+user_one_id | integer | not null
+user_two_id | integer | not null
+status | integer | not null (0 for pending; 1 for active)
+
 ## settled_transactions (to group, where neg values are what's owed)
 
+Column Name | Data Type | Details
+--- | --- | ---
+id | integer | not null
 
 ## unsettled_transactions (to group)
+Column Name | Data Type | Details
+--- | --- | ---
+id | integer | not null
