@@ -44,11 +44,11 @@ id | integer | not null
 
 ## friendships (joins table for many users to many users)
 ref: https://www.codedodle.com/2014/12/social-network-friends-database.html
-Column Name | Less | Pretty
+Column Name | Data Type | Details
 --- | --- | ---
 id | integer | not null
-1 | 2 | 3
-
+user_one_id |  | 
+user_two_id | |
 ## settled_transactions (to group, where neg values are what's owed)
 
 
