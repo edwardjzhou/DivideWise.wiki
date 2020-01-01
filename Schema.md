@@ -37,13 +37,19 @@ index on session_token, unique: true
 index on author_id
 
 ## memberships (joins table for many users in 1 group and many groups for 1 user)
-Markdown | Less | Pretty
+Column Name | Data Type | Details
 --- | --- | ---
-id | integer | 
-1 | 2 | 3
+id | integer | not null
+ | 2 | 3
 
 ## friendships (joins table for many users to many users)
-Markdown | Less | Pretty
+ref: https://www.codedodle.com/2014/12/social-network-friends-database.html
+Column Name | Less | Pretty
 --- | --- | ---
-id | integer | 
+id | integer | not null
 1 | 2 | 3
+
+## settled_transactions (to group, where neg values are what's owed)
+
+
+## unsettled_transactions (to group)
