@@ -39,6 +39,8 @@ Column Name | Data Type | Details
 id | integer | not null, primary key
 user_id | integer | not null, foreign key
 group_id | integer | not null, foreign key
+| created_at| datetime| not null|
+| updated_at| datetime| not null|
 
 ## friendships (joins table for 1 user to many users)
 Column Name | Data Type | Details
@@ -47,6 +49,8 @@ id | integer | not null, primary key
 user_one_id | integer | not null, foreign key
 user_two_id | integer | not null, foreign key  (where user_two_id has to be greater than user_one_id)
 status | integer | not null (0 for pending where user_one initiated; 1 for pending where user_two initiated; 2 for active; 3 for blocked)
+| created_at| datetime| not null|
+| updated_at| datetime| not null|
 
 ## settled_transactions (to group, where neg values were what was paid)
 Column Name | Data Type | Details
@@ -55,6 +59,8 @@ id | integer | not null, primary key
 user_id | integer | not null, foreign key
 group_id | integer | not null, foreign key
 amount | integer | not null (in cents)
+| created_at| datetime| not null|
+| updated_at| datetime| not null|
 
 ## unsettled_transactions (to group, where neg values are what's owed)
 Column Name | Data Type | Details
@@ -63,3 +69,5 @@ id | integer | not null, primary key
 user_id | integer | not null, foreign key
 group_id | integer | not null, foreign key
 amount | integer | not null (in cents)
+| created_at| datetime| not null|
+| updated_at| datetime| not null|
