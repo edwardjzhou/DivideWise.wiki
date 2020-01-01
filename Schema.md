@@ -11,10 +11,18 @@
 | created_at| datetime| not null|
 | updated_at| datetime| not null|
 
-index on username, unique: true
-index on email, unique: true
-index on session_token, unique: true
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
 
+## comments
+| Column Name   | Data Type     | Details |
+| ------------- |:-------------:| -------:|
+| id            |    integer  |   not null, primary key|
+| group_id     |    integer |  not null, foreign key |
+| body   |    string  | not null  |
+| created_at| datetime| not null|
+| updated_at| datetime| not null|
 
 ## groups
 | Column Name   | Data Type     | Details |
