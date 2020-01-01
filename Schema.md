@@ -20,45 +20,38 @@ index on session_token, unique: true
 | Column Name   | Data Type     | Details |
 | ------------- |:-------------:| -------:|
 | id            |    integer  |   not null, primary key|
-| name       |     string |  not null, indexed, unique|
-| email          |    string  |  not null, indexed, unique|
-| password_digest|    string |not null|
-| session_token| string| not null, indexed, unique|
+| group_name     |    string |  not null, indexed |
+| description   |    string  | not null  |
 | created_at| datetime| not null|
 | updated_at| datetime| not null|
-
-|column name|	data type	|details|
-|id	| integer|	|not null, primary key|
-|name	|string |	|not null|
-|description	|string|	not null, indexed, foreign key|
-|created_at|	datetime|	not null|
-|updated_at|	datetime|	not null|
-|users references users
-index on author_id
 
 ## memberships (joins table for many users in 1 group and many groups for 1 user)
 Column Name | Data Type | Details
 --- | --- | ---
-id | integer | not null
-user_id | integer | not null
-group_id | integer | not null
+id | integer | not null, primary key
+user_id | integer | not null, foreign key
+group_id | integer | not null, foreign key
 
-## friendships (joins table for many users to many users)
-ref: https://www.codedodle.com/2014/12/social-network-friends-database.html
+## friendships (joins table for 1 user to many users)
 Column Name | Data Type | Details
 --- | --- | ---
-id | integer | not null
-user_one_id | integer | not null
-user_two_id | integer | not null
-status | integer | not null (0 for pending; 1 for active)
+id | integer | not null, primary key
+user_one_id | integer | not null, foreign key
+user_two_id | integer | not null, foreign key  (where user_two_id has to be greater than user_one_id)
+status | integer | not null (0 for pending where user_one initiated; 1 for pending where user_two initiated; 2 for active; 3 for blocked)
 
-## settled_transactions (to group, where neg values are what's owed)
-
+## settled_transactions (to group, where neg values were what was paid)
 Column Name | Data Type | Details
 --- | --- | ---
-id | integer | not null
+id | integer | not null, primary key
+user_id | integer | not null, foreign key
+group_id | integer | not null, foreign key
+amount | integer | not null (in cents)
 
-## unsettled_transactions (to group)
+## unsettled_transactions (to group, where neg values are what's owed)
 Column Name | Data Type | Details
 --- | --- | ---
-id | integer | not null
+id | integer | not null, primary key
+user_id | integer | not null, foreign key
+group_id | integer | not null, foreign key
+amount | integer | not null (in cents)
