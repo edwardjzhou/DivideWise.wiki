@@ -1,6 +1,6 @@
-Welcome to my Splitwise clone's wiki!
+Welcome to the wiki of Reconciliationwise, a Splitwise clone!
 
-# Splitwise Design Documents
+# Reconciliationwise Design Documents
 * **[Heroku live app](https://www.google.com)**
 * [MVP list](https://github.com/featurerich1/full-stack-project/wiki/MVP-list)
 * [Schema](https://github.com/featurerich1/full-stack-project/wiki/Schema)
