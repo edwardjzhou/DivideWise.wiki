@@ -59,6 +59,7 @@ id | integer | not null, primary key
 user_id | integer | not null, foreign key
 group_id | integer | not null, foreign key
 amount | integer | not null (in cents)
+| settlementType | integer | not null (ex: 0 for cash; 1 by venmo)
 | created_at| datetime| not null|
 | updated_at| datetime| not null|
 
