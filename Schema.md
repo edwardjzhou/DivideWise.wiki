@@ -46,6 +46,18 @@
 * index on `lender_id`
 * index on `borrower_id`
 
+## `transactions`
+|**Column Name**| **Data Type**| **Details**|
+--- | --- | ---
+| `id` | integer | not null, primary key |
+| `expense_id` | integer | not null, foreign key |
+| `amount` | integer | not null (in cents) |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `expense_id` references `expenses` 
+* index on `expense_id`
+
 ## `comments`
 | **Column Name**   | **Data Type**    | **Details** |
 | ------------- |-------------| -------|
@@ -57,25 +69,3 @@
 
 * `expense_id` references `expenses`
 * index on `expense_id`
-
-## `groups`
-| **Column Name**   | **Data Type**     | **Details** |
-| ------------- |-------------| -------|
-| `id`            |    integer    | not null, primary key |
-| `group_name`    |    string     | not null, indexed |
-| `description`   |    string     | not null |
-| `created_at`| datetime | not null |
-| `updated_at`| datetime | not null |
-
-## `memberships`
-**Column Name** | **Data Type** | **Details**
---- | --- | ---
-| `id` | integer | not null, primary key |
-| `user_id` | integer | not null, foreign key |
-| `group_id` | integer | not null, foreign key |
-| `created_at` | datetime| not null |
-| `updated_at`| datetime| not null |
-
-* `user_id` references `users`
-* `group_id` references `groups`
-* index on `[user_id, group_id], unique: true`
