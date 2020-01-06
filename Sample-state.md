@@ -1,34 +1,44 @@
 ```javascript
 {
   entities: {
-    chirps: {
+    bills: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        lenderId: 1,`
+        borrowerId: 2,
+        amount: 1000,
+        settled: false
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        lender_user_id: 1,`
+        borrower_user_id: 3,
+        amount: 1999,
+        settled: true
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        lender_user_id: 2,`
+        borrower_user_id: 1,
+        amount: 10000,
+        settled: false
       }
     },
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
+      1: {
+        id: 1,
+        username: "edward",
+        transactions: [1, 2, 3]      
       },
-      25: {
+      2: {
         id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        username: "oliver",
+        transactions: [1, 3]
+      },
+      3: {
+        id: 25,
+        username: "yin",
+        transactions: [2]
       }
     },
     chirpLikes: {
