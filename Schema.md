@@ -2,7 +2,7 @@
 
 ## `users`
 | **Column Name**  | **Data Type**     | **Details** |
-| ------------- |:-------------:| -------:|
+| ------------- |-------------| -------|
 | `id`            |    integer  |   not null, primary key|
 | `username`       |     string |  not null, indexed, unique|
 | `email`          |    string  |  not null, indexed, unique|
@@ -27,7 +27,7 @@
 * `user_one_id` references `users`
 * `user_two_id` references `users` 
 * index on `[user_one_id, user_two_id], unique: true`
-* `user_one_id` must be smaller than `user_two_id`
+* validates `user_one_id` must be smaller than `user_two_id`
 
 ## `expenses`
 |**Column Name**| **Data Type**| **Details**|
@@ -48,7 +48,7 @@
 
 ## `comments`
 | **Column Name**   | **Data Type**    | **Details** |
-| ------------- |:-------------:| -------:|
+| ------------- |-------------| -------|
 | `id` | integer |   not null, primary key|
 | `expense_id` |    integer |  not null, foreign key |
 | `body`|    string  | not null  |
@@ -60,7 +60,7 @@
 
 ## `groups`
 | **Column Name**   | **Data Type**     | **Details** |
-| ------------- |:-------------:| -------:|
+| ------------- |-------------| -------|
 | `id`            |    integer    | not null, primary key |
 | `group_name`    |    string     | not null, indexed |
 | `description`   |    string     | not null |
