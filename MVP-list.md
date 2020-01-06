@@ -17,7 +17,7 @@ Dividewise, a Splitwise clone, is an expense tracker that allows users to add wh
 ## 6. Comments (1/16, 1 days)
 * Logged in users can comment on expenses
 * Comments are displayed for both borrower and lender
-7. Production README (1/17, 0.5 days)
+## 7. Production README (1/17, 0.5 days)
 
 ## Future
 1. Bonus: Groups
