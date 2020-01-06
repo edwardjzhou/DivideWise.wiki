@@ -27,7 +27,7 @@
 * `user_one_id` references `users`
 * `user_two_id` references `users` 
 * index on `[user_one_id, user_two_id], unique: true`
-* `user_one_id` must be smaller than `user_two_id
+* `user_one_id` must be smaller than `user_two_id`
 
 ## `expenses`
 |**Column Name**| **Data Type**| **Details**|
