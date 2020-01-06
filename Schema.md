@@ -57,7 +57,6 @@ Column Name | Data Type | Details
 | id | integer | not null, primary key |
 | creditor_user_id | integer | not null, foreign key |
 | debtor_user_id | integer | not null, foreign key |
-| group_id | integer | not null, foreign key |
 | amount | integer | not null (in cents) |
 | settled | boolean | not null
 | created_at| datetime| not null |
