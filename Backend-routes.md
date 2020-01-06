@@ -16,4 +16,4 @@
 * `DELETE /api/expenses/:id` - removes an expense
 ### `transactions`
 * `POST /api/expenses/:expense_id/` - make a transactional payment on the expense
-Note: transactions does not include a GET route because we will have these routes render the api/expenses/show.json.jbuilder view. See Sample State.
+* Note: transactions does not include a GET route because we will have these routes render the api/expenses/show.json.jbuilder view. See Sample State.
