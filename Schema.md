@@ -52,23 +52,14 @@ status | integer | not null (0 for pending where user_one initiated; 1 for pendi
 | created_at| datetime| not null|
 | updated_at| datetime| not null|
 
-## settled_transactions (to group, where neg values were what was paid)
+## bills 
 Column Name | Data Type | Details
 --- | --- | ---
-id | integer | not null, primary key
-user_id | integer | not null, foreign key
-group_id | integer | not null, foreign key
-amount | integer | not null (in cents)
-| settlementType | integer | not null (ex: 0 for cash; 1 by venmo)
-| created_at| datetime| not null|
-| updated_at| datetime| not null|
-
-## unsettled_transactions (to group, where neg values are what's owed)
-Column Name | Data Type | Details
---- | --- | ---
-id | integer | not null, primary key
-user_id | integer | not null, foreign key
-group_id | integer | not null, foreign key
-amount | integer | not null (in cents)
+| id | integer | not null, primary key |
+| creditor_user_id | integer | not null, foreign key |
+| debtor_user_id } integer | not null, foreign key |
+| group_id | integer | not null, foreign key |
+| amount | integer | not null (in cents) |
+| settled | boolean | not null
 | created_at| datetime| not null|
 | updated_at| datetime| not null|
