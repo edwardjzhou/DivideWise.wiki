@@ -39,17 +39,23 @@
 * `user_one_id` references `users`
 * `user_two_id` references `users` 
 * index on `[user_one_id, user_two_id]`, unique: true
+* `user_one_id` must be smaller than `user_two_id
 
 ## `expenses`
 |**Column Name**| **Data Type**| **Details**|
 --- | --- | ---
 | `id` | integer | not null, primary key |
-| `lender_user_id` | integer | not null, foreign key |
-| `borrower_user_id` | integer | not null, foreign key |
+| `lender_id` | integer | not null, foreign key |
+| `borrower_id` | integer | not null, foreign key |
 | `amount` | integer | not null (in cents) |
 | `settled` | boolean | not null
 | `created_at` | datetime| not null |
 | `updated_at` | datetime| not null |
+
+* `lender_id` references `users`
+* `borrower_id` references `users` 
+* index on `lender_id`
+* index on `borrower_id`
 
 ## `groups`
 | **Column Name**   | **Data Type**     | **Details** |
