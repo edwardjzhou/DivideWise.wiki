@@ -14,7 +14,6 @@ GET /api/expenses/:id - returns an expense
 POST /api/expenses - creates an expense
 PATCH /api/expenses/:id - edits an expense
 DELETE /api/expenses/:id - removes an expense
-###likes
-POST /api/chirps/:chirp_id/likes - like a chirp
-DELETE /api/chirps/:chirp_id/likes - unlike a chirp
-Note: likes does not include a GET route because we will have these routes render the api/chirps/show.json.jbuilder view. See Sample State.
+### `transactions`
+POST /api/expenses/:expense_id/ - make a transactional payment on the expense
+Note: transactions does not include a GET route because we will have these routes render the api/expenses/show.json.jbuilder view. See Sample State.
