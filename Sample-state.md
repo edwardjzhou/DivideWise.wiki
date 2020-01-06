@@ -1,7 +1,7 @@
 ```javascript
 {
   entities: {
-    bills: {
+    expenses: {
       1: {
         id: 1,
         lenderId: 1,`
@@ -31,38 +31,24 @@
         transactions: [1, 2, 3]      
       },
       2: {
-        id: 25,
+        id: 2,
         username: "oliver",
         transactions: [1, 3]
       },
       3: {
-        id: 25,
+        id: 3,
         username: "yin",
         transactions: [2]
       }
     },
-    chirpLikes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
-      },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
-      },
-    }
   },
   ui: {
     loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    expenseForm: ["Chirp body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 1 }
 }
 ```
