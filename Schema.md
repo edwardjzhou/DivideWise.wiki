@@ -45,6 +45,7 @@
 |**Column Name**| **Data Type**| **Details**|
 --- | --- | ---
 | `id` | integer | not null, primary key |
+| `description` | string | not null |
 | `lender_id` | integer | not null, foreign key |
 | `borrower_id` | integer | not null, foreign key |
 | `amount` | integer | not null (in cents) |
@@ -74,3 +75,7 @@
 | `group_id` | integer | not null, foreign key |
 | `created_at` | datetime| not null |
 | `updated_at`| datetime| not null |
+
+* `user_id` references `users`
+* `group_id` references `groups`
+* index on `[user_id, group_id]`, unique: true
