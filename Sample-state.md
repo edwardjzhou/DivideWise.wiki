@@ -7,38 +7,58 @@
         lenderId: 1,`
         borrowerId: 2,
         amount: 1000,
-        settled: false
+        settled: false,
+        involvedTransactions: []
       },
       2: {
         id: 2,
         lender_user_id: 1,`
         borrower_user_id: 3,
         amount: 1999,
-        settled: true
+        settled: true,
+        involvedTransactions: [1,2,3]
       },
       3: {
         id: 3,
         lender_user_id: 2,`
         borrower_user_id: 1,
         amount: 10000,
-        settled: false
+        settled: false,
+        involvedTransactions: []
       }
     },
     users: {
       1: {
         id: 1,
         username: "edward",
-        transactions: [1, 2, 3]      
+        involvedExpenses: [1, 2, 3]      
       },
       2: {
         id: 2,
         username: "oliver",
-        transactions: [1, 3]
+        involvedExpenses: [1, 3]
       },
       3: {
         id: 3,
         username: "yin",
-        transactions: [2]
+        involvedExpenses: [2]
+      }
+    },
+    transactions: {
+      1: {
+        id: 1,
+        amount: 50,
+        time: 1578353336
+      },
+      2: {
+        id: 2,
+        amount: 1,
+        time: 1578353337
+      },
+      3: {
+        id: 3,
+        amount: 3,
+        time: 1578353338
       }
     },
   },
@@ -47,7 +67,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    expenseForm: ["Chirp body cannot be blank"],
+    expenseForm: ["Expense form cannot be blank"],
   },
   session: { currentUserId: 1 }
 }
