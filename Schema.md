@@ -55,8 +55,8 @@ user_two_id | integer | not null, foreign key  (where user_two_id has to be grea
 Column Name | Data Type | Details
 --- | --- | ---
 | id | integer | not null, primary key |
-| creditor_user_id | integer | not null, foreign key |
-| debtor_user_id | integer | not null, foreign key |
+| lender_user_id | integer | not null, foreign key |
+| borrower_user_id | integer | not null, foreign key |
 | amount | integer | not null (in cents) |
 | settled | boolean | not null
 | created_at| datetime| not null |
