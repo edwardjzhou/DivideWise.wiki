@@ -62,10 +62,10 @@
 | **Column Name**   | **Data Type**    | **Details** |
 | ------------- |-------------| -------|
 | `id` | integer |   not null, primary key|
-| `expense_id` |    integer |  not null, foreign key |
+| `bill_id` |    integer |  not null, foreign key |
 | `body`|    string  | not null  |
 | `created_at`| datetime| not null|
 | `updated_at`| datetime| not null|
 
-* `expense_id` references `expenses`
-* index on `expense_id`
+* `bill_id` references `bills`
+* index on `bill_id`
