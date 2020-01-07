@@ -29,7 +29,7 @@
 * index on `[user_one_id, user_two_id], unique: true`
 * validates `user_one_id` must be smaller than `user_two_id`
 
-## `expenses`
+## `bills`
 |**Column Name**| **Data Type**| **Details**|
 --- | --- | ---
 | `id` | integer | not null, primary key |
@@ -46,17 +46,17 @@
 * index on `lender_id`
 * index on `borrower_id`
 
-## `transactions`
+## `payments`
 |**Column Name**| **Data Type**| **Details**|
 --- | --- | ---
 | `id` | integer | not null, primary key |
-| `expense_id` | integer | not null, foreign key |
+| `bill_id` | integer | not null, foreign key |
 | `amount` | integer | not null (in cents) |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `expense_id` references `expenses` 
-* index on `expense_id`
+* `bill_id` references `bills` 
+* index on `bill_id`
 
 ## `comments`
 | **Column Name**   | **Data Type**    | **Details** |
