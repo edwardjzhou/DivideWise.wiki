@@ -18,8 +18,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/dashboard`
     * `BillIndex`
         * `BillIndexItem`
-* `/friends/:friendId`
-    * `FriendComponent`
 * `/bills/new`
     * `BillForm`
 * `/bills/:billId`
