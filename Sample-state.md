@@ -15,7 +15,7 @@
         lender_user_id: 1,`
         borrower_user_id: 3,
         amount: 1999,
-        settled: false,
+        settled: true,
         relatedPayments: [1,2,3]
       },
       3: {
@@ -31,23 +31,26 @@
       1: {
         id: 1,
         username: "edward",
-        relatedBills: [1, 2, 3]      
+        lendingBills: [1, 2], 
+        borrowingBills: [3]
       },
       2: {
         id: 2,
         username: "oliver",
-        relatedBills: [1, 3]
+        lendingBills: [3], 
+        borrowingBills: [1]
       },
       3: {
         id: 3,
         username: "yin",
-        relatedBills: [2]
+        lendingBills: [], 
+        borrowingBills: [2]
       }
     },
     payments: {
       1: {
         id: 1,
-        amount: 50,
+        amount: 1997,
         time: 1578353336
       },
       2: {
@@ -57,7 +60,7 @@
       },
       3: {
         id: 3,
-        amount: 3,
+        amount: 1,
         time: 1578353338
       }
     },
