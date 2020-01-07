@@ -24,7 +24,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `BillForm`
 * `/bills/:billId`
     * `BillShow`
-    * `CommentShow`
+    * `CommentIndex`
+        * `CommentIndexItem`
     * `PaymentIndex`
         * `PaymentIndexItem`
 * `/bills/:billId/edit`
