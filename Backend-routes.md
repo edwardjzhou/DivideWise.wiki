@@ -21,5 +21,5 @@
 * `POST /api/bills/:bill_id/payments` - creates a payment on a bill
 * Note: payments does not include a GET route because we will have these routes render the api/bills/show.json.jbuilder view. See Sample State.
 ### `comments`
-* `POST /api/bills/:bill_id/comments - creates a comment on a bill
-* `DELETE /api/bills/:bill_id/comments/:id - removes a comment on a bill
+* `POST /api/bills/:bill_id/comments` - creates a comment on a bill
+* `DELETE /api/bills/:bill_id/comments/:id` - removes a comment on a bill
