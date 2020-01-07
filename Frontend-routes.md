@@ -17,15 +17,15 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `SessionForm`
 * `/dashboard`
     * `BillIndex`
-    * `BillIndexItem`
+        * `BillIndexItem`
 * `/friends/:friendId`
     * `FriendComponent`
-    * `BillIndexItem`
 * `/bills/new`
     * `BillForm`
 * `/bills/:billId`
     * `BillShow`
     * `CommentShow`
-    * `PaymentsIndex`
+    * `PaymentIndex`
+        * `PaymentIndexItem`
 * `/bills/:billId/edit`
     * `BillForm`
