@@ -50,13 +50,16 @@
 |**Column Name**| **Data Type**| **Details**|
 --- | --- | ---
 | `id` | integer | not null, primary key |
+| `payer_id` | integer | not null, foreign key |
 | `bill_id` | integer | not null, foreign key |
 | `amount` | integer | not null (in cents) |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+* `payer_id` references `users`
 * `bill_id` references `bills` 
 * index on `bill_id`
+* index on `payer_id`
 
 ## `comments`
 | **Column Name**   | **Data Type**    | **Details** |
