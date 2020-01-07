@@ -65,10 +65,13 @@
 | **Column Name**   | **Data Type**    | **Details** |
 | ------------- |-------------| -------|
 | `id` | integer |   not null, primary key|
+| `user_id` | integer | not null, foreign key |
 | `bill_id` |    integer |  not null, foreign key |
 | `body`|    string  | not null  |
 | `created_at`| datetime| not null|
 | `updated_at`| datetime| not null|
 
 * `bill_id` references `bills`
+* `user_id` references `users`
 * index on `bill_id`
+* index on `user_id`
