@@ -1,22 +1,22 @@
 ```javascript
 {
   entities: {
-    expenses: {
+    bills: {
       1: {
         id: 1,
         lenderId: 1,`
         borrowerId: 2,
         amount: 1000,
         settled: false,
-        involvedTransactions: []
+        relatedPayments: []
       },
       2: {
         id: 2,
         lender_user_id: 1,`
         borrower_user_id: 3,
         amount: 1999,
-        settled: true,
-        involvedTransactions: [1,2,3]
+        settled: false,
+        relatedPayments: [1,2,3]
       },
       3: {
         id: 3,
@@ -24,27 +24,27 @@
         borrower_user_id: 1,
         amount: 10000,
         settled: false,
-        involvedTransactions: []
+        relatedPayments: []
       }
     },
     users: {
       1: {
         id: 1,
         username: "edward",
-        involvedExpenses: [1, 2, 3]      
+        relatedBills: [1, 2, 3]      
       },
       2: {
         id: 2,
         username: "oliver",
-        involvedExpenses: [1, 3]
+        relatedBills: [1, 3]
       },
       3: {
         id: 3,
         username: "yin",
-        involvedExpenses: [2]
+        relatedBills: [2]
       }
     },
-    transactions: {
+    payments: {
       1: {
         id: 1,
         amount: 50,
